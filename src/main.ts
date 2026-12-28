@@ -107,4 +107,3 @@ mailLink.href = `mailto:${EMAIL}`;
 mailLink.textContent = `${EMAIL} ↗`;
 $('#year').textContent = String(new Date().getFullYear());
 void loadVideos();
-
