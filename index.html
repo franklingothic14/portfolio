@@ -1,87 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[META_TITLE]</title>
-  <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-</head>
-<body>
-
-  <!-- Background Axis -->
-  <div class="axis axis-v axis-1"></div>
-  <div class="axis axis-v axis-red"></div> 
-  <div class="axis axis-v axis-3"></div>
-  <div class="axis axis-h axis-4"></div>
-  
-  <!-- Micro Data -->
-  <div class="micro-data data-tl">
-    <span class="red-text">[SYS_CODE_1]</span><br>
-    SYS.INIT_
-  </div>
-  <div class="micro-data data-tr">
-    [DATA.STREAM_ACTIVE]<br>
-    DIR: ROOT/[DIR_NAME]<br>
-    <span class="red-text">STATUS: OVRD</span>
-  </div>
-
-  <header class="site-header">
-    <h1 class="logo">[LOGO_TEXT]</h1>
-    <nav>
-      <a href="#work">[NAV_ITEM_1]</a>
-      <a href="#about">[NAV_ITEM_2]</a>
-    </nav>
-  </header>
-
-  <!-- Hero Section -->
-  <section class="hero-graphic">
-    <div class="radar-circle">
-      <div class="radar-inner"></div>
-      <div class="radar-cross"></div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F2F1ED" />
+    <meta name="description" content="Video Editor, Motion Design, Videography." />
+    <title>Video Editor, Motion Design &amp; Videography</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="site-header"><a class="wordmark" href="#top" aria-label="Back to top">RS</a><nav aria-label="Main navigation"><a href="#portfolio">Work</a></nav></header>
+      <main id="top">
+        <section class="hero page-wrap" aria-labelledby="hero-title">
+          <div class="hero-top"><span class="eyebrow">Independent practice</span><span class="eyebrow">Available for select projects ↗</span></div>
+          <h1 id="hero-title">Roman Skrypnyk<span class="period">.</span></h1>
+          <div class="hero-sub"><p>Communication Motion Designer</p><p class="hero-note">Video editing, motion design and videography for clear, considered communication.</p></div>
+          <div class="intro-grid">
+            <div class="portrait"><img src="/photo.jpg" alt="Portrait" onerror="this.hidden=true; this.nextElementSibling.hidden=false" /><span hidden>RS</span></div>
+            <div class="profile-meta">
+              <div class="skills-meta"><span class="mono">SKILLS &amp; TOOLS</span><p><strong>Design:</strong> After Effects, Premiere Pro, Illustrator, Photoshop, Figma</p><p><strong>AE plugins:</strong> Duik Angela, Element 3D, Particular, Shine, Shadow, Mocha, Newton</p><p><strong>AI:</strong> Claude, Nano Banana (image generation), SEEDANCE / KLING (video generation)</p></div>
+            </div>
+          </div>
+        </section>
+<section id="portfolio" class="section page-wrap"><div class="section-heading"><span class="section-no">01</span><h2>Portfolio</h2><span class="section-meta">Selected moving image / <span id="work-count">—</span></span></div><div class="toolbar"><div id="filters" class="tabs" role="group" aria-label="Filter works"></div><div class="view-toggle" role="group" aria-label="Portfolio view"><button type="button" data-view="index" aria-pressed="true">Index</button><button type="button" data-view="grid" aria-pressed="false">Grid</button></div></div><div id="works" aria-live="polite"><p class="status">Loading works…</p></div></section>
+      </main>
+      <footer class="site-footer"><span>© <span id="year"></span></span><a id="mail-link" href="mailto:romanskrypnyk@tutamail.com">romanskrypnyk@tutamail.com</a><a href="#top">Back to top ↑</a></footer>
     </div>
-    <div class="red-square"></div>
-    
-    <div class="hero-text">
-      <h2>[HERO_TITLE_LINE_1]<br>[HERO_TITLE_LINE_2]</h2>
-      <p>[HERO_DESCRIPTION]</p>
-    </div>
-  </section>
-
-  <!-- Work Section -->
-  <section id="work" class="work-container">
-    <div class="section-divider">
-      <span class="red-text">■</span> [SECTION_1_TITLE]
-    </div>
-    <div id="work-grid" class="grid-container">
-      <p class="loading-msg">AWAITING SIGNAL...</p>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="work-container about-section">
-    <div class="section-divider">
-      <span class="red-text">■</span> [SECTION_2_TITLE]
-    </div>
-    <div class="text-block">
-      <p>[ABOUT_PARAGRAPH_1]</p>
-      <br>
-      <p>[ABOUT_PARAGRAPH_2]</p>
-    </div>
-  </section>
-
-  <footer class="site-footer work-container">
-    <div class="section-divider"></div>
-    <div class="footer-grid">
-      <p>SYS.DATE: [CURRENT_YEAR]</p>
-      <div class="links">
-        <a href="mailto:[EMAIL_LINK]">[EMAIL_TEXT]</a>
-        <a href="[SOCIAL_LINK_1]" target="_blank">[SOCIAL_TEXT_1]</a>
-        <a href="[SOCIAL_LINK_2]" target="_blank">[SOCIAL_TEXT_2]</a>
-      </div>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
+    <dialog id="video-dialog" class="video-dialog"><button class="dialog-close" type="button" aria-label="Close video">Close ×</button><div class="dialog-content"></div></dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
 </html>
+
